@@ -1,0 +1,41 @@
+# Node
+node_modules
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+dist
+build
+coverage
+
+# Logs
+logs
+*.log
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# Docker
+docker-compose.yml
+Dockerfile
+
+# Sequelize
+migrations/*.js.map
+seeders/*.js.map
+
+# MQTT client junk (if generated)
+**/*.tsbuildinfo
+
+# Git
+.git
+.gitignore

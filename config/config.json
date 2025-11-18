@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "daffa213",
+    "database": "capstone-backend",
+    "host": "root-db-1",
+    "dialect": "postgres"
+  },
+  "test": {
+    "username": "postgres",
+    "password": "daffa213",
+    "database": "capstone-backend-test",
+    "host": "local-postgres",
+    "dialect": "postgres"
+  },
+  "production": {
+    "username": "postgres",
+    "password": "daffa213",
+    "database": "capstone-backend",
+    "host": "root-db-1",
+    "dialect": "postgres"
+  }
+}
